@@ -1,0 +1,640 @@
+[
+  {
+    "return_id": "RET00001",
+    "order_id": "ORD00001",
+    "product_id": "PROD0013",
+    "return_date": {
+      "$date": "2025-11-20T13:36:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Rejected",
+    "refund_amount": 3687.76
+  },
+  {
+    "return_id": "RET00002",
+    "order_id": "ORD00011",
+    "product_id": "PROD0040",
+    "return_date": {
+      "$date": "2025-07-26T21:45:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 1225.57
+  },
+  {
+    "return_id": "RET00003",
+    "order_id": "ORD00016",
+    "product_id": "PROD0067",
+    "return_date": {
+      "$date": "2025-11-10T18:52:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Requested",
+    "refund_amount": 7132.12
+  },
+  {
+    "return_id": "RET00004",
+    "order_id": "ORD00020",
+    "product_id": "PROD0013",
+    "return_date": {
+      "$date": "2025-09-16T18:18:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Rejected",
+    "refund_amount": 11851.38
+  },
+  {
+    "return_id": "RET00005",
+    "order_id": "ORD00033",
+    "product_id": "PROD0041",
+    "return_date": {
+      "$date": "2025-09-02T18:54:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 12025.16
+  },
+  {
+    "return_id": "RET00006",
+    "order_id": "ORD00035",
+    "product_id": "PROD0067",
+    "return_date": {
+      "$date": "2025-06-13T21:38:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Rejected",
+    "refund_amount": 7020.06
+  },
+  {
+    "return_id": "RET00007",
+    "order_id": "ORD00047",
+    "product_id": "PROD0034",
+    "return_date": {
+      "$date": "2025-08-14T12:43:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Rejected",
+    "refund_amount": 6426.09
+  },
+  {
+    "return_id": "RET00008",
+    "order_id": "ORD00052",
+    "product_id": "PROD0024",
+    "return_date": {
+      "$date": "2025-07-21T11:51:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Rejected",
+    "refund_amount": 6884.04
+  },
+  {
+    "return_id": "RET00009",
+    "order_id": "ORD00074",
+    "product_id": "PROD0001",
+    "return_date": {
+      "$date": "2025-05-14T15:24:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Approved",
+    "refund_amount": 16655.38
+  },
+  {
+    "return_id": "RET00010",
+    "order_id": "ORD00079",
+    "product_id": "PROD0002",
+    "return_date": {
+      "$date": "2025-08-28T09:25:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Approved",
+    "refund_amount": 39082.32
+  },
+  {
+    "return_id": "RET00011",
+    "order_id": "ORD00086",
+    "product_id": "PROD0068",
+    "return_date": {
+      "$date": "2025-10-23T12:31:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Approved",
+    "refund_amount": 5955.87
+  },
+  {
+    "return_id": "RET00012",
+    "order_id": "ORD00098",
+    "product_id": "PROD0074",
+    "return_date": {
+      "$date": "2025-07-11T17:49:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Rejected",
+    "refund_amount": 2516.13
+  },
+  {
+    "return_id": "RET00013",
+    "order_id": "ORD00130",
+    "product_id": "PROD0039",
+    "return_date": {
+      "$date": "2025-05-25T10:39:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Rejected",
+    "refund_amount": 717.02
+  },
+  {
+    "return_id": "RET00014",
+    "order_id": "ORD00131",
+    "product_id": "PROD0014",
+    "return_date": {
+      "$date": "2025-10-12T18:55:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Completed",
+    "refund_amount": 11611.29
+  },
+  {
+    "return_id": "RET00015",
+    "order_id": "ORD00146",
+    "product_id": "PROD0016",
+    "return_date": {
+      "$date": "2025-10-13T09:17:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Approved",
+    "refund_amount": 4684.17
+  },
+  {
+    "return_id": "RET00016",
+    "order_id": "ORD00148",
+    "product_id": "PROD0010",
+    "return_date": {
+      "$date": "2025-12-03T17:07:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Rejected",
+    "refund_amount": 46312.56
+  },
+  {
+    "return_id": "RET00017",
+    "order_id": "ORD00163",
+    "product_id": "PROD0053",
+    "return_date": {
+      "$date": "2025-03-13T08:32:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Completed",
+    "refund_amount": 10523.13
+  },
+  {
+    "return_id": "RET00018",
+    "order_id": "ORD00170",
+    "product_id": "PROD0075",
+    "return_date": {
+      "$date": "2025-06-03T21:14:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Approved",
+    "refund_amount": 4285.53
+  },
+  {
+    "return_id": "RET00019",
+    "order_id": "ORD00178",
+    "product_id": "PROD0031",
+    "return_date": {
+      "$date": "2025-04-01T13:55:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Requested",
+    "refund_amount": 6368.9
+  },
+  {
+    "return_id": "RET00020",
+    "order_id": "ORD00181",
+    "product_id": "PROD0042",
+    "return_date": {
+      "$date": "2026-01-22T22:17:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Requested",
+    "refund_amount": 4339.58
+  },
+  {
+    "return_id": "RET00021",
+    "order_id": "ORD00186",
+    "product_id": "PROD0035",
+    "return_date": {
+      "$date": "2025-05-19T22:15:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Approved",
+    "refund_amount": 4003.0
+  },
+  {
+    "return_id": "RET00022",
+    "order_id": "ORD00190",
+    "product_id": "PROD0025",
+    "return_date": {
+      "$date": "2025-05-18T09:44:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Requested",
+    "refund_amount": 2472.64
+  },
+  {
+    "return_id": "RET00023",
+    "order_id": "ORD00201",
+    "product_id": "PROD0047",
+    "return_date": {
+      "$date": "2025-10-07T15:18:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Approved",
+    "refund_amount": 8551.52
+  },
+  {
+    "return_id": "RET00024",
+    "order_id": "ORD00202",
+    "product_id": "PROD0072",
+    "return_date": {
+      "$date": "2025-11-01T20:50:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Rejected",
+    "refund_amount": 3681.96
+  },
+  {
+    "return_id": "RET00025",
+    "order_id": "ORD00204",
+    "product_id": "PROD0049",
+    "return_date": {
+      "$date": "2025-03-15T11:56:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Requested",
+    "refund_amount": 8403.74
+  },
+  {
+    "return_id": "RET00026",
+    "order_id": "ORD00237",
+    "product_id": "PROD0040",
+    "return_date": {
+      "$date": "2025-08-21T21:44:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Approved",
+    "refund_amount": 1234.54
+  },
+  {
+    "return_id": "RET00027",
+    "order_id": "ORD00247",
+    "product_id": "PROD0005",
+    "return_date": {
+      "$date": "2025-12-12T08:38:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Approved",
+    "refund_amount": 34015.84
+  },
+  {
+    "return_id": "RET00028",
+    "order_id": "ORD00261",
+    "product_id": "PROD0050",
+    "return_date": {
+      "$date": "2025-08-05T17:04:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Rejected",
+    "refund_amount": 27385.71
+  },
+  {
+    "return_id": "RET00029",
+    "order_id": "ORD00270",
+    "product_id": "PROD0066",
+    "return_date": {
+      "$date": "2025-05-08T22:50:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 4784.43
+  },
+  {
+    "return_id": "RET00030",
+    "order_id": "ORD00281",
+    "product_id": "PROD0005",
+    "return_date": {
+      "$date": "2025-06-09T19:55:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Requested",
+    "refund_amount": 57272.22
+  },
+  {
+    "return_id": "RET00031",
+    "order_id": "ORD00291",
+    "product_id": "PROD0008",
+    "return_date": {
+      "$date": "2025-11-21T21:52:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Rejected",
+    "refund_amount": 4162.74
+  },
+  {
+    "return_id": "RET00032",
+    "order_id": "ORD00308",
+    "product_id": "PROD0077",
+    "return_date": {
+      "$date": "2025-05-18T21:35:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Approved",
+    "refund_amount": 14286.48
+  },
+  {
+    "return_id": "RET00033",
+    "order_id": "ORD00312",
+    "product_id": "PROD0039",
+    "return_date": {
+      "$date": "2025-07-05T18:44:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Requested",
+    "refund_amount": 806.36
+  },
+  {
+    "return_id": "RET00034",
+    "order_id": "ORD00313",
+    "product_id": "PROD0042",
+    "return_date": {
+      "$date": "2025-09-01T10:39:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 4790.24
+  },
+  {
+    "return_id": "RET00035",
+    "order_id": "ORD00333",
+    "product_id": "PROD0068",
+    "return_date": {
+      "$date": "2025-11-29T16:07:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Approved",
+    "refund_amount": 1811.64
+  },
+  {
+    "return_id": "RET00036",
+    "order_id": "ORD00337",
+    "product_id": "PROD0055",
+    "return_date": {
+      "$date": "2025-03-16T13:37:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Requested",
+    "refund_amount": 16109.88
+  },
+  {
+    "return_id": "RET00037",
+    "order_id": "ORD00343",
+    "product_id": "PROD0074",
+    "return_date": {
+      "$date": "2026-01-01T12:39:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Approved",
+    "refund_amount": 2752.2
+  },
+  {
+    "return_id": "RET00038",
+    "order_id": "ORD00362",
+    "product_id": "PROD0070",
+    "return_date": {
+      "$date": "2026-01-20T21:14:00Z"
+    },
+    "return_reason": "Damaged product",
+    "return_status": "Completed",
+    "refund_amount": 3182.46
+  },
+  {
+    "return_id": "RET00039",
+    "order_id": "ORD00388",
+    "product_id": "PROD0078",
+    "return_date": {
+      "$date": "2025-07-20T17:19:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 7634.12
+  },
+  {
+    "return_id": "RET00040",
+    "order_id": "ORD00390",
+    "product_id": "PROD0028",
+    "return_date": {
+      "$date": "2025-04-03T08:19:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Completed",
+    "refund_amount": 1061.22
+  },
+  {
+    "return_id": "RET00041",
+    "order_id": "ORD00398",
+    "product_id": "PROD0036",
+    "return_date": {
+      "$date": "2025-02-17T15:56:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Rejected",
+    "refund_amount": 13068.87
+  },
+  {
+    "return_id": "RET00042",
+    "order_id": "ORD00410",
+    "product_id": "PROD0016",
+    "return_date": {
+      "$date": "2025-04-21T15:07:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Completed",
+    "refund_amount": 14293.71
+  },
+  {
+    "return_id": "RET00043",
+    "order_id": "ORD00412",
+    "product_id": "PROD0007",
+    "return_date": {
+      "$date": "2025-07-24T08:37:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Requested",
+    "refund_amount": 3018.97
+  },
+  {
+    "return_id": "RET00044",
+    "order_id": "ORD00413",
+    "product_id": "PROD0070",
+    "return_date": {
+      "$date": "2025-08-27T16:28:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Requested",
+    "refund_amount": 3183.0
+  },
+  {
+    "return_id": "RET00045",
+    "order_id": "ORD00414",
+    "product_id": "PROD0056",
+    "return_date": {
+      "$date": "2025-12-27T16:19:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Completed",
+    "refund_amount": 21990.46
+  },
+  {
+    "return_id": "RET00046",
+    "order_id": "ORD00422",
+    "product_id": "PROD0013",
+    "return_date": {
+      "$date": "2025-12-26T20:31:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Requested",
+    "refund_amount": 3810.8
+  },
+  {
+    "return_id": "RET00047",
+    "order_id": "ORD00424",
+    "product_id": "PROD0024",
+    "return_date": {
+      "$date": "2025-05-07T20:18:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Requested",
+    "refund_amount": 3712.02
+  },
+  {
+    "return_id": "RET00048",
+    "order_id": "ORD00426",
+    "product_id": "PROD0018",
+    "return_date": {
+      "$date": "2025-12-30T10:30:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Rejected",
+    "refund_amount": 9941.61
+  },
+  {
+    "return_id": "RET00049",
+    "order_id": "ORD00430",
+    "product_id": "PROD0055",
+    "return_date": {
+      "$date": "2025-09-09T22:14:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Completed",
+    "refund_amount": 7286.77
+  },
+  {
+    "return_id": "RET00050",
+    "order_id": "ORD00433",
+    "product_id": "PROD0078",
+    "return_date": {
+      "$date": "2025-03-31T15:54:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Approved",
+    "refund_amount": 7356.04
+  },
+  {
+    "return_id": "RET00051",
+    "order_id": "ORD00440",
+    "product_id": "PROD0058",
+    "return_date": {
+      "$date": "2025-12-28T20:14:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Rejected",
+    "refund_amount": 2059.84
+  },
+  {
+    "return_id": "RET00052",
+    "order_id": "ORD00468",
+    "product_id": "PROD0047",
+    "return_date": {
+      "$date": "2025-05-12T15:26:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Rejected",
+    "refund_amount": 26537.25
+  },
+  {
+    "return_id": "RET00053",
+    "order_id": "ORD00471",
+    "product_id": "PROD0056",
+    "return_date": {
+      "$date": "2025-09-10T18:11:00Z"
+    },
+    "return_reason": "Changed mind",
+    "return_status": "Completed",
+    "refund_amount": 34024.56
+  },
+  {
+    "return_id": "RET00054",
+    "order_id": "ORD00479",
+    "product_id": "PROD0066",
+    "return_date": {
+      "$date": "2025-07-29T21:09:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Completed",
+    "refund_amount": 3282.12
+  },
+  {
+    "return_id": "RET00055",
+    "order_id": "ORD00481",
+    "product_id": "PROD0028",
+    "return_date": {
+      "$date": "2026-01-11T08:01:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Rejected",
+    "refund_amount": 3396.84
+  },
+  {
+    "return_id": "RET00056",
+    "order_id": "ORD00483",
+    "product_id": "PROD0068",
+    "return_date": {
+      "$date": "2025-09-14T16:54:00Z"
+    },
+    "return_reason": "Product not as described",
+    "return_status": "Rejected",
+    "refund_amount": 5568.45
+  },
+  {
+    "return_id": "RET00057",
+    "order_id": "ORD00492",
+    "product_id": "PROD0053",
+    "return_date": {
+      "$date": "2025-04-15T11:06:00Z"
+    },
+    "return_reason": "Size or fit issue",
+    "return_status": "Requested",
+    "refund_amount": 29620.98
+  },
+  {
+    "return_id": "RET00058",
+    "order_id": "ORD00498",
+    "product_id": "PROD0046",
+    "return_date": {
+      "$date": "2025-07-13T20:56:00Z"
+    },
+    "return_reason": "Wrong item received",
+    "return_status": "Requested",
+    "refund_amount": 25208.67
+  }
+]

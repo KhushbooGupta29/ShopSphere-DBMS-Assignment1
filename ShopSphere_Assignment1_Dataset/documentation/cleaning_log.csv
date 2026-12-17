@@ -1,0 +1,5 @@
+collection,check,raw finding,action taken,raw_count,cleaned_count,reason
+customers,Duplicate customer_id,1 duplicate row: CUST0018,Removed duplicate; retained first occurrence,301,300,Unique identifier required
+customers,Missing email,1 null email: CUST0043,Retained as null; email is optional and missingness is documented,301,300,Do not invent personal contact data; cleaned count changes only due to duplicate removal
+products,Negative stock_quantity,1 value of -5,Set stock_quantity to 0 in cleaned version,80,80,Stock cannot be negative
+orders,Broken customer reference,1 reference to CUST9999,Restored original generated reference CUST0225,500,500,Every order must reference an existing customer

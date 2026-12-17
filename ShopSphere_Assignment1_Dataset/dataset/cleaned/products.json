@@ -1,0 +1,962 @@
+[
+  {
+    "product_id": "PROD0001",
+    "product_name": "Wireless Earbuds",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 8604.56,
+    "stock_quantity": 43,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-05-25T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0002",
+    "product_name": "Wireless Earbuds - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 13867.27,
+    "stock_quantity": 35,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-05-03T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0003",
+    "product_name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 15302.52,
+    "stock_quantity": 38,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-04T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0004",
+    "product_name": "Bluetooth Speaker - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 6269.81,
+    "stock_quantity": 193,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-02-08T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0005",
+    "product_name": "Smart Watch",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 18211.5,
+    "stock_quantity": 14,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-03-06T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0006",
+    "product_name": "Smart Watch - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 705.6,
+    "stock_quantity": 225,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-08T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0007",
+    "product_name": "USB-C Hub",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 3140.63,
+    "stock_quantity": 191,
+    "is_active": false,
+    "created_at": {
+      "$date": "2025-11-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0008",
+    "product_name": "USB-C Hub - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 1358.65,
+    "stock_quantity": 189,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-13T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0009",
+    "product_name": "Power Bank",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 21921.24,
+    "stock_quantity": 0,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-10-14T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0010",
+    "product_name": "Power Bank - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 23217.29,
+    "stock_quantity": 169,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-04-01T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0011",
+    "product_name": "Keyboard",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 13869.11,
+    "stock_quantity": 52,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-07-22T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0012",
+    "product_name": "Keyboard - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 9611.15,
+    "stock_quantity": 117,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-11-09T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0013",
+    "product_name": "Wireless Mouse",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 3825.03,
+    "stock_quantity": 11,
+    "is_active": false,
+    "created_at": {
+      "$date": "2024-04-27T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0014",
+    "product_name": "Wireless Mouse - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 12362.13,
+    "stock_quantity": 114,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-08-20T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0015",
+    "product_name": "Webcam",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 11977.76,
+    "stock_quantity": 57,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-03-01T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0016",
+    "product_name": "Webcam - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 4988.46,
+    "stock_quantity": 97,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-02-07T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0017",
+    "product_name": "External SSD",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 13880.18,
+    "stock_quantity": 24,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-01-22T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0018",
+    "product_name": "External SSD - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 3166.72,
+    "stock_quantity": 74,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-04-30T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0019",
+    "product_name": "Phone Stand",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 15516.78,
+    "stock_quantity": 45,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-05-26T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0020",
+    "product_name": "Phone Stand - Model 2",
+    "category": "Electronics",
+    "brand": "Nova",
+    "unit_price": 24379.9,
+    "stock_quantity": 234,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-06-03T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0021",
+    "product_name": "Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 2846.71,
+    "stock_quantity": 62,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-14T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0022",
+    "product_name": "Cotton T-Shirt - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 2787.72,
+    "stock_quantity": 154,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-06-28T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0023",
+    "product_name": "Denim Jeans",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 4031.71,
+    "stock_quantity": 206,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-02-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0024",
+    "product_name": "Denim Jeans - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 3574.62,
+    "stock_quantity": 176,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-07-16T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0025",
+    "product_name": "Running Shoes",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 1282.88,
+    "stock_quantity": 247,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-12-30T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0026",
+    "product_name": "Running Shoes - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 4774.62,
+    "stock_quantity": 163,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-10-04T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0027",
+    "product_name": "Backpack",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 2392.76,
+    "stock_quantity": 169,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0028",
+    "product_name": "Backpack - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 1115.96,
+    "stock_quantity": 62,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-04-18T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0029",
+    "product_name": "Casual Shirt",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 1486.62,
+    "stock_quantity": 121,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-08-27T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0030",
+    "product_name": "Casual Shirt - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 4859.2,
+    "stock_quantity": 163,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0031",
+    "product_name": "Sports Jacket",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 3232.14,
+    "stock_quantity": 130,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-05-09T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0032",
+    "product_name": "Sports Jacket - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 3840.06,
+    "stock_quantity": 129,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-09-17T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0033",
+    "product_name": "Wallet",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 3595.25,
+    "stock_quantity": 151,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-11-02T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0034",
+    "product_name": "Wallet - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 2132.55,
+    "stock_quantity": 76,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-12-27T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0035",
+    "product_name": "Sunglasses",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 4029.37,
+    "stock_quantity": 51,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-12-29T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0036",
+    "product_name": "Sunglasses - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 4168.6,
+    "stock_quantity": 114,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-10-02T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0037",
+    "product_name": "Kurta",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 2753.54,
+    "stock_quantity": 19,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-08-11T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0038",
+    "product_name": "Kurta - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 5036.68,
+    "stock_quantity": 104,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-05T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0039",
+    "product_name": "Handbag",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 385.44,
+    "stock_quantity": 31,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-04-21T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0040",
+    "product_name": "Handbag - Model 2",
+    "category": "Fashion",
+    "brand": "UrbanCo",
+    "unit_price": 1309.21,
+    "stock_quantity": 232,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-07-28T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0041",
+    "product_name": "Mixer Grinder",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 5985.53,
+    "stock_quantity": 238,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-03-31T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0042",
+    "product_name": "Mixer Grinder - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 2281.32,
+    "stock_quantity": 84,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-07-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0043",
+    "product_name": "Electric Kettle",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 9368.9,
+    "stock_quantity": 17,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-11-24T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0044",
+    "product_name": "Electric Kettle - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 10586.51,
+    "stock_quantity": 148,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-01-13T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0045",
+    "product_name": "Storage Containers",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 8219.77,
+    "stock_quantity": 120,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-10-31T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0046",
+    "product_name": "Storage Containers - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 8588.76,
+    "stock_quantity": 93,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-10-29T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0047",
+    "product_name": "Bedsheet Set",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 8776.41,
+    "stock_quantity": 215,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-11-04T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0048",
+    "product_name": "Bedsheet Set - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 1813.0,
+    "stock_quantity": 157,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-08-10T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0049",
+    "product_name": "LED Desk Lamp",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 4233.05,
+    "stock_quantity": 145,
+    "is_active": false,
+    "created_at": {
+      "$date": "2024-01-30T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0050",
+    "product_name": "LED Desk Lamp - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 8997.62,
+    "stock_quantity": 57,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-01-27T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0051",
+    "product_name": "Water Bottle",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 9674.76,
+    "stock_quantity": 173,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-10T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0052",
+    "product_name": "Water Bottle - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 746.86,
+    "stock_quantity": 14,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-24T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0053",
+    "product_name": "Air Fryer",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 10199.59,
+    "stock_quantity": 203,
+    "is_active": false,
+    "created_at": {
+      "$date": "2025-01-18T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0054",
+    "product_name": "Air Fryer - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 9247.98,
+    "stock_quantity": 246,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-06-11T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0055",
+    "product_name": "Cushion Set",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 7804.89,
+    "stock_quantity": 157,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-02-20T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0056",
+    "product_name": "Cushion Set - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 11125.64,
+    "stock_quantity": 124,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-31T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0057",
+    "product_name": "Cookware Set",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 9727.38,
+    "stock_quantity": 139,
+    "is_active": false,
+    "created_at": {
+      "$date": "2025-07-25T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0058",
+    "product_name": "Cookware Set - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 1084.25,
+    "stock_quantity": 137,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-04-04T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0059",
+    "product_name": "Wall Clock",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 6747.94,
+    "stock_quantity": 44,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-06-15T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0060",
+    "product_name": "Wall Clock - Model 2",
+    "category": "Home & Kitchen",
+    "brand": "HomeEase",
+    "unit_price": 3307.86,
+    "stock_quantity": 237,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-08-13T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0061",
+    "product_name": "Hair Dryer",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 566.85,
+    "stock_quantity": 94,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-09T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0062",
+    "product_name": "Hair Dryer - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1951.13,
+    "stock_quantity": 100,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-14T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0063",
+    "product_name": "Electric Toothbrush",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 3078.79,
+    "stock_quantity": 102,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-05-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0064",
+    "product_name": "Electric Toothbrush - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 4623.79,
+    "stock_quantity": 227,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-11-11T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0065",
+    "product_name": "Face Cleanser",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 317.18,
+    "stock_quantity": 125,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-10-15T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0066",
+    "product_name": "Face Cleanser - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1709.05,
+    "stock_quantity": 139,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-03T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0067",
+    "product_name": "Trimmer",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 3754.11,
+    "stock_quantity": 213,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-28T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0068",
+    "product_name": "Trimmer - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1930.83,
+    "stock_quantity": 151,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-04-20T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0069",
+    "product_name": "Sunscreen SPF 50",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1443.46,
+    "stock_quantity": 31,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-02T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0070",
+    "product_name": "Sunscreen SPF 50 - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1065.82,
+    "stock_quantity": 168,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-10-06T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0071",
+    "product_name": "Moisturiser",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 4985.43,
+    "stock_quantity": 201,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-02-26T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0072",
+    "product_name": "Moisturiser - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1276.6,
+    "stock_quantity": 242,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-28T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0073",
+    "product_name": "Hair Straightener",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 4170.36,
+    "stock_quantity": 45,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-03-14T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0074",
+    "product_name": "Hair Straightener - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 2632.4,
+    "stock_quantity": 198,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-19T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0075",
+    "product_name": "Beard Oil",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1407.53,
+    "stock_quantity": 85,
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-08-10T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0076",
+    "product_name": "Beard Oil - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 2986.01,
+    "stock_quantity": 68,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-10-17T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0077",
+    "product_name": "Body Lotion",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 4609.49,
+    "stock_quantity": 113,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-02-20T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0078",
+    "product_name": "Body Lotion - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 3659.62,
+    "stock_quantity": 50,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-11-25T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0079",
+    "product_name": "Nail Care Kit",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 1536.18,
+    "stock_quantity": 88,
+    "is_active": true,
+    "created_at": {
+      "$date": "2024-09-27T00:00:00Z"
+    }
+  },
+  {
+    "product_id": "PROD0080",
+    "product_name": "Nail Care Kit - Model 2",
+    "category": "Personal Care",
+    "brand": "GlowCare",
+    "unit_price": 4499.93,
+    "stock_quantity": 120,
+    "is_active": false,
+    "created_at": {
+      "$date": "2024-12-27T00:00:00Z"
+    }
+  }
+]

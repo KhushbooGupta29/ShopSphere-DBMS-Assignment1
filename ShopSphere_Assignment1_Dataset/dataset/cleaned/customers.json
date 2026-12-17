@@ -1,0 +1,5402 @@
+[
+  {
+    "customer_id": "CUST0001",
+    "first_name": "Aarav",
+    "last_name": "Iyer",
+    "email": "aarav.iyer1@example.com",
+    "phone": "+916300988126",
+    "registration_date": {
+      "$date": "2024-07-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "297202"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0002",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra2@example.com",
+    "phone": "+917790555645",
+    "registration_date": {
+      "$date": "2024-06-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "624952"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0003",
+    "first_name": "Saanvi",
+    "last_name": "Kumar",
+    "email": "saanvi.kumar3@example.com",
+    "phone": "+918733299203",
+    "registration_date": {
+      "$date": "2025-11-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "326948"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0004",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma4@example.com",
+    "phone": "+917144731841",
+    "registration_date": {
+      "$date": "2025-04-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "439001"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0005",
+    "first_name": "Anaya",
+    "last_name": "Gupta",
+    "email": "anaya.gupta5@example.com",
+    "phone": "+918709556364",
+    "registration_date": {
+      "$date": "2024-12-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "629419"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0006",
+    "first_name": "Saanvi",
+    "last_name": "Iyer",
+    "email": "saanvi.iyer6@example.com",
+    "phone": "+919454144048",
+    "registration_date": {
+      "$date": "2024-08-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "507411"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0007",
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "email": "rohan.sharma7@example.com",
+    "phone": "+916651553319",
+    "registration_date": {
+      "$date": "2024-03-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "767243"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0008",
+    "first_name": "Rohan",
+    "last_name": "Jain",
+    "email": "rohan.jain8@example.com",
+    "phone": "+918740919732",
+    "registration_date": {
+      "$date": "2025-12-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "383760"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0009",
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "email": "neha.gupta9@example.com",
+    "phone": "+919468734188",
+    "registration_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "777170"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0010",
+    "first_name": "Aisha",
+    "last_name": "Kumar",
+    "email": "aisha.kumar10@example.com",
+    "phone": "+916802051397",
+    "registration_date": {
+      "$date": "2025-04-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "304738"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0011",
+    "first_name": "Aisha",
+    "last_name": "Malhotra",
+    "email": "aisha.malhotra11@example.com",
+    "phone": "+917122905777",
+    "registration_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "112634"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0012",
+    "first_name": "Priya",
+    "last_name": "Das",
+    "email": "priya.das12@example.com",
+    "phone": "+916781805843",
+    "registration_date": {
+      "$date": "2024-03-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "535211"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0013",
+    "first_name": "Simran",
+    "last_name": "Singh",
+    "email": "simran.singh13@example.com",
+    "phone": "+919567675246",
+    "registration_date": {
+      "$date": "2025-11-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "260982"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0014",
+    "first_name": "Aarav",
+    "last_name": "Gupta",
+    "email": "aarav.gupta14@example.com",
+    "phone": "+919402425736",
+    "registration_date": {
+      "$date": "2025-11-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "146263"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0015",
+    "first_name": "Saanvi",
+    "last_name": "Singh",
+    "email": "saanvi.singh15@example.com",
+    "phone": "+919808278235",
+    "registration_date": {
+      "$date": "2024-02-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "772007"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0016",
+    "first_name": "Rahul",
+    "last_name": "Gupta",
+    "email": "rahul.gupta16@example.com",
+    "phone": "+916323402976",
+    "registration_date": {
+      "$date": "2025-05-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "117824"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0017",
+    "first_name": "Karan",
+    "last_name": "Patel",
+    "email": "karan.patel17@example.com",
+    "phone": "+918237243082",
+    "registration_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "305933"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0018",
+    "first_name": "Diya",
+    "last_name": "Singh",
+    "email": "diya.singh18@example.com",
+    "phone": "+919537160909",
+    "registration_date": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "337925"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0019",
+    "first_name": "Anaya",
+    "last_name": "Verma",
+    "email": "anaya.verma19@example.com",
+    "phone": "+917025035250",
+    "registration_date": {
+      "$date": "2024-01-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "156028"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0020",
+    "first_name": "Rahul",
+    "last_name": "Jain",
+    "email": "rahul.jain20@example.com",
+    "phone": "+919899750980",
+    "registration_date": {
+      "$date": "2025-09-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "620067"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0021",
+    "first_name": "Aisha",
+    "last_name": "Kumar",
+    "email": "aisha.kumar21@example.com",
+    "phone": "+916984064229",
+    "registration_date": {
+      "$date": "2025-09-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "746174"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0022",
+    "first_name": "Simran",
+    "last_name": "Mehta",
+    "email": "simran.mehta22@example.com",
+    "phone": "+918738736328",
+    "registration_date": {
+      "$date": "2024-12-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "416340"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0023",
+    "first_name": "Diya",
+    "last_name": "Jain",
+    "email": "diya.jain23@example.com",
+    "phone": "+919969692673",
+    "registration_date": {
+      "$date": "2024-04-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "745322"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0024",
+    "first_name": "Aditya",
+    "last_name": "Verma",
+    "email": "aditya.verma24@example.com",
+    "phone": "+917587890632",
+    "registration_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "132364"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0025",
+    "first_name": "Myra",
+    "last_name": "Sharma",
+    "email": "myra.sharma25@example.com",
+    "phone": "+916741990240",
+    "registration_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "575636"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0026",
+    "first_name": "Dev",
+    "last_name": "Mehta",
+    "email": "dev.mehta26@example.com",
+    "phone": "+919039383717",
+    "registration_date": {
+      "$date": "2024-11-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "470520"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0027",
+    "first_name": "Saanvi",
+    "last_name": "Patel",
+    "email": "saanvi.patel27@example.com",
+    "phone": "+917920829988",
+    "registration_date": {
+      "$date": "2025-11-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "440295"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0028",
+    "first_name": "Diya",
+    "last_name": "Das",
+    "email": "diya.das28@example.com",
+    "phone": "+918064569899",
+    "registration_date": {
+      "$date": "2024-12-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "369237"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0029",
+    "first_name": "Vivaan",
+    "last_name": "Reddy",
+    "email": "vivaan.reddy29@example.com",
+    "phone": "+916546916567",
+    "registration_date": {
+      "$date": "2025-07-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "419388"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0030",
+    "first_name": "Aditya",
+    "last_name": "Jain",
+    "email": "aditya.jain30@example.com",
+    "phone": "+916968169949",
+    "registration_date": {
+      "$date": "2024-04-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "650689"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0031",
+    "first_name": "Anaya",
+    "last_name": "Mehta",
+    "email": "anaya.mehta31@example.com",
+    "phone": "+917147068311",
+    "registration_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "778413"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0032",
+    "first_name": "Aarav",
+    "last_name": "Verma",
+    "email": "aarav.verma32@example.com",
+    "phone": "+919689046402",
+    "registration_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "502900"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0033",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma33@example.com",
+    "phone": "+916479557691",
+    "registration_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "509512"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0034",
+    "first_name": "Rohan",
+    "last_name": "Kumar",
+    "email": "rohan.kumar34@example.com",
+    "phone": "+919180714513",
+    "registration_date": {
+      "$date": "2025-04-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "125369"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0035",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra35@example.com",
+    "phone": "+917407613589",
+    "registration_date": {
+      "$date": "2024-06-26T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "553026"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0036",
+    "first_name": "Neha",
+    "last_name": "Mehta",
+    "email": "neha.mehta36@example.com",
+    "phone": "+918499307665",
+    "registration_date": {
+      "$date": "2024-10-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "727515"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0037",
+    "first_name": "Aditya",
+    "last_name": "Sharma",
+    "email": "aditya.sharma37@example.com",
+    "phone": "+916274636548",
+    "registration_date": {
+      "$date": "2025-06-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "655582"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0038",
+    "first_name": "Rohan",
+    "last_name": "Verma",
+    "email": "rohan.verma38@example.com",
+    "phone": "+917411832987",
+    "registration_date": {
+      "$date": "2024-01-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "766908"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0039",
+    "first_name": "Dev",
+    "last_name": "Singh",
+    "email": "dev.singh39@example.com",
+    "phone": "+918414552304",
+    "registration_date": {
+      "$date": "2025-06-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "373293"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0040",
+    "first_name": "Neha",
+    "last_name": "Iyer",
+    "email": "neha.iyer40@example.com",
+    "phone": "+919430569342",
+    "registration_date": {
+      "$date": "2024-06-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "372750"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0041",
+    "first_name": "Rohan",
+    "last_name": "Malhotra",
+    "email": "rohan.malhotra41@example.com",
+    "phone": "+917277689015",
+    "registration_date": {
+      "$date": "2024-05-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "269086"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0042",
+    "first_name": "Saanvi",
+    "last_name": "Jain",
+    "email": "saanvi.jain42@example.com",
+    "phone": "+917860140165",
+    "registration_date": {
+      "$date": "2024-09-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "413939"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0043",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma43@example.com",
+    "phone": "+917522992803",
+    "registration_date": {
+      "$date": "2025-11-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "416706"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0044",
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan.gupta44@example.com",
+    "phone": "+916310799619",
+    "registration_date": {
+      "$date": "2024-12-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "579392"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0045",
+    "first_name": "Diya",
+    "last_name": "Malhotra",
+    "email": "diya.malhotra45@example.com",
+    "phone": "+919542332796",
+    "registration_date": {
+      "$date": "2025-02-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "393553"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0046",
+    "first_name": "Arjun",
+    "last_name": "Kumar",
+    "email": "arjun.kumar46@example.com",
+    "phone": "+918542148991",
+    "registration_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "732807"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0047",
+    "first_name": "Myra",
+    "last_name": "Gupta",
+    "email": "myra.gupta47@example.com",
+    "phone": "+917683578293",
+    "registration_date": {
+      "$date": "2024-02-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "362132"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0048",
+    "first_name": "Rohan",
+    "last_name": "Mehta",
+    "email": "rohan.mehta48@example.com",
+    "phone": "+919034516686",
+    "registration_date": {
+      "$date": "2024-11-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "569027"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0049",
+    "first_name": "Rohan",
+    "last_name": "Iyer",
+    "email": "rohan.iyer49@example.com",
+    "phone": "+918895634267",
+    "registration_date": {
+      "$date": "2025-06-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "323904"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0050",
+    "first_name": "Dev",
+    "last_name": "Singh",
+    "email": "dev.singh50@example.com",
+    "phone": "+919080394243",
+    "registration_date": {
+      "$date": "2025-01-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "205188"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0051",
+    "first_name": "Rahul",
+    "last_name": "Reddy",
+    "email": "rahul.reddy51@example.com",
+    "phone": "+918761195687",
+    "registration_date": {
+      "$date": "2025-01-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "455123"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0052",
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "email": "arjun.singh52@example.com",
+    "phone": "+919854458694",
+    "registration_date": {
+      "$date": "2024-06-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "265228"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0053",
+    "first_name": "Rohan",
+    "last_name": "Verma",
+    "email": "rohan.verma53@example.com",
+    "phone": "+918562199940",
+    "registration_date": {
+      "$date": "2024-04-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "674351"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0054",
+    "first_name": "Aditya",
+    "last_name": "Malhotra",
+    "email": "aditya.malhotra54@example.com",
+    "phone": "+916752113512",
+    "registration_date": {
+      "$date": "2024-11-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "722449"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0055",
+    "first_name": "Arjun",
+    "last_name": "Malhotra",
+    "email": "arjun.malhotra55@example.com",
+    "phone": "+916481932154",
+    "registration_date": {
+      "$date": "2024-12-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "736935"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0056",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta56@example.com",
+    "phone": "+919125666687",
+    "registration_date": {
+      "$date": "2025-01-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "267434"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0057",
+    "first_name": "Karan",
+    "last_name": "Singh",
+    "email": "karan.singh57@example.com",
+    "phone": "+918686671675",
+    "registration_date": {
+      "$date": "2024-06-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "316980"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0058",
+    "first_name": "Neha",
+    "last_name": "Reddy",
+    "email": "neha.reddy58@example.com",
+    "phone": "+919985502068",
+    "registration_date": {
+      "$date": "2024-08-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "625442"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0059",
+    "first_name": "Diya",
+    "last_name": "Kumar",
+    "email": "diya.kumar59@example.com",
+    "phone": "+919433292590",
+    "registration_date": {
+      "$date": "2024-06-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "651525"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0060",
+    "first_name": "Rohan",
+    "last_name": "Iyer",
+    "email": "rohan.iyer60@example.com",
+    "phone": "+919780215197",
+    "registration_date": {
+      "$date": "2024-08-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "181322"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0061",
+    "first_name": "Saanvi",
+    "last_name": "Reddy",
+    "email": "saanvi.reddy61@example.com",
+    "phone": "+918677640890",
+    "registration_date": {
+      "$date": "2024-07-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "253670"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0062",
+    "first_name": "Rahul",
+    "last_name": "Gupta",
+    "email": "rahul.gupta62@example.com",
+    "phone": "+917679925945",
+    "registration_date": {
+      "$date": "2024-10-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "613052"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0063",
+    "first_name": "Myra",
+    "last_name": "Verma",
+    "email": "myra.verma63@example.com",
+    "phone": "+919868664599",
+    "registration_date": {
+      "$date": "2024-12-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "405962"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0064",
+    "first_name": "Myra",
+    "last_name": "Jain",
+    "email": "myra.jain64@example.com",
+    "phone": "+918586309066",
+    "registration_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "655726"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0065",
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan.gupta65@example.com",
+    "phone": "+919694571406",
+    "registration_date": {
+      "$date": "2024-09-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "354005"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0066",
+    "first_name": "Myra",
+    "last_name": "Jain",
+    "email": "myra.jain66@example.com",
+    "phone": "+919992309475",
+    "registration_date": {
+      "$date": "2024-04-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "773615"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0067",
+    "first_name": "Aarav",
+    "last_name": "Iyer",
+    "email": "aarav.iyer67@example.com",
+    "phone": "+916775937471",
+    "registration_date": {
+      "$date": "2024-10-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "267193"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0068",
+    "first_name": "Diya",
+    "last_name": "Patel",
+    "email": "diya.patel68@example.com",
+    "phone": "+918735354971",
+    "registration_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "794303"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0069",
+    "first_name": "Priya",
+    "last_name": "Malhotra",
+    "email": "priya.malhotra69@example.com",
+    "phone": "+917893319605",
+    "registration_date": {
+      "$date": "2024-01-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "559197"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0070",
+    "first_name": "Myra",
+    "last_name": "Verma",
+    "email": "myra.verma70@example.com",
+    "phone": "+919450354855",
+    "registration_date": {
+      "$date": "2025-06-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "240328"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0071",
+    "first_name": "Neha",
+    "last_name": "Jain",
+    "email": "neha.jain71@example.com",
+    "phone": "+919560786104",
+    "registration_date": {
+      "$date": "2025-10-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "573461"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0072",
+    "first_name": "Karan",
+    "last_name": "Iyer",
+    "email": "karan.iyer72@example.com",
+    "phone": "+916434626484",
+    "registration_date": {
+      "$date": "2025-08-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "594966"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0073",
+    "first_name": "Vivaan",
+    "last_name": "Reddy",
+    "email": "vivaan.reddy73@example.com",
+    "phone": "+917453251632",
+    "registration_date": {
+      "$date": "2024-02-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "584225"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0074",
+    "first_name": "Diya",
+    "last_name": "Malhotra",
+    "email": "diya.malhotra74@example.com",
+    "phone": "+917565407363",
+    "registration_date": {
+      "$date": "2024-04-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "335497"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0075",
+    "first_name": "Priya",
+    "last_name": "Mehta",
+    "email": "priya.mehta75@example.com",
+    "phone": "+918233654808",
+    "registration_date": {
+      "$date": "2024-06-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "706034"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0076",
+    "first_name": "Myra",
+    "last_name": "Verma",
+    "email": "myra.verma76@example.com",
+    "phone": "+916153356945",
+    "registration_date": {
+      "$date": "2024-12-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "735648"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0077",
+    "first_name": "Karan",
+    "last_name": "Das",
+    "email": "karan.das77@example.com",
+    "phone": "+916032491254",
+    "registration_date": {
+      "$date": "2025-06-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "246958"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0078",
+    "first_name": "Diya",
+    "last_name": "Verma",
+    "email": "diya.verma78@example.com",
+    "phone": "+916284030371",
+    "registration_date": {
+      "$date": "2025-01-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "177589"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0079",
+    "first_name": "Karan",
+    "last_name": "Reddy",
+    "email": "karan.reddy79@example.com",
+    "phone": "+918179395608",
+    "registration_date": {
+      "$date": "2024-09-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "737587"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0080",
+    "first_name": "Anaya",
+    "last_name": "Jain",
+    "email": "anaya.jain80@example.com",
+    "phone": "+919251617222",
+    "registration_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "719530"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0081",
+    "first_name": "Karan",
+    "last_name": "Singh",
+    "email": "karan.singh81@example.com",
+    "phone": "+918576644232",
+    "registration_date": {
+      "$date": "2024-09-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "317077"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0082",
+    "first_name": "Myra",
+    "last_name": "Singh",
+    "email": "myra.singh82@example.com",
+    "phone": "+917520048755",
+    "registration_date": {
+      "$date": "2024-12-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "424181"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0083",
+    "first_name": "Saanvi",
+    "last_name": "Kumar",
+    "email": "saanvi.kumar83@example.com",
+    "phone": "+917697270125",
+    "registration_date": {
+      "$date": "2025-11-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "663927"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0084",
+    "first_name": "Aisha",
+    "last_name": "Singh",
+    "email": "aisha.singh84@example.com",
+    "phone": "+919077507173",
+    "registration_date": {
+      "$date": "2025-01-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "473717"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0085",
+    "first_name": "Karan",
+    "last_name": "Patel",
+    "email": "karan.patel85@example.com",
+    "phone": "+919539464377",
+    "registration_date": {
+      "$date": "2024-08-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "593301"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0086",
+    "first_name": "Aisha",
+    "last_name": "Das",
+    "email": "aisha.das86@example.com",
+    "phone": "+917204188528",
+    "registration_date": {
+      "$date": "2025-10-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "516808"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0087",
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "email": "priya.gupta87@example.com",
+    "phone": "+916158961446",
+    "registration_date": {
+      "$date": "2024-02-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "628349"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0088",
+    "first_name": "Aditya",
+    "last_name": "Das",
+    "email": "aditya.das88@example.com",
+    "phone": "+916836235254",
+    "registration_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "160622"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0089",
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "email": "arjun.patel89@example.com",
+    "phone": "+918189127005",
+    "registration_date": {
+      "$date": "2024-10-03T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "273722"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0090",
+    "first_name": "Aditya",
+    "last_name": "Patel",
+    "email": "aditya.patel90@example.com",
+    "phone": "+917250425470",
+    "registration_date": {
+      "$date": "2025-01-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "691269"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0091",
+    "first_name": "Aisha",
+    "last_name": "Kumar",
+    "email": "aisha.kumar91@example.com",
+    "phone": "+918488158858",
+    "registration_date": {
+      "$date": "2025-12-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "755925"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0092",
+    "first_name": "Saanvi",
+    "last_name": "Kumar",
+    "email": "saanvi.kumar92@example.com",
+    "phone": "+917338518306",
+    "registration_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "522546"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0093",
+    "first_name": "Neha",
+    "last_name": "Das",
+    "email": "neha.das93@example.com",
+    "phone": "+916943823592",
+    "registration_date": {
+      "$date": "2024-08-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "164919"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0094",
+    "first_name": "Aarav",
+    "last_name": "Patel",
+    "email": "aarav.patel94@example.com",
+    "phone": "+917396536652",
+    "registration_date": {
+      "$date": "2024-12-03T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "213163"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0095",
+    "first_name": "Aarav",
+    "last_name": "Verma",
+    "email": "aarav.verma95@example.com",
+    "phone": "+916173931180",
+    "registration_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "342292"
+    },
+    "customer_segment": "Premium",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0096",
+    "first_name": "Diya",
+    "last_name": "Verma",
+    "email": "diya.verma96@example.com",
+    "phone": "+916762623958",
+    "registration_date": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "181007"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0097",
+    "first_name": "Vivaan",
+    "last_name": "Das",
+    "email": "vivaan.das97@example.com",
+    "phone": "+919180187508",
+    "registration_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "235985"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0098",
+    "first_name": "Aditya",
+    "last_name": "Kumar",
+    "email": "aditya.kumar98@example.com",
+    "phone": "+917119016458",
+    "registration_date": {
+      "$date": "2025-11-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "646949"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0099",
+    "first_name": "Myra",
+    "last_name": "Iyer",
+    "email": "myra.iyer99@example.com",
+    "phone": "+916590951008",
+    "registration_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "340022"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0100",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra100@example.com",
+    "phone": "+919069546204",
+    "registration_date": {
+      "$date": "2025-03-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "262237"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0101",
+    "first_name": "Karan",
+    "last_name": "Patel",
+    "email": "karan.patel101@example.com",
+    "phone": "+916090589960",
+    "registration_date": {
+      "$date": "2025-07-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "695405"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0102",
+    "first_name": "Myra",
+    "last_name": "Kumar",
+    "email": "myra.kumar102@example.com",
+    "phone": "+916661295350",
+    "registration_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "793606"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0103",
+    "first_name": "Vivaan",
+    "last_name": "Iyer",
+    "email": "vivaan.iyer103@example.com",
+    "phone": "+916695688386",
+    "registration_date": {
+      "$date": "2024-06-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "413366"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0104",
+    "first_name": "Arjun",
+    "last_name": "Kumar",
+    "email": "arjun.kumar104@example.com",
+    "phone": "+918055815756",
+    "registration_date": {
+      "$date": "2024-04-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "635400"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0105",
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "email": "neha.singh105@example.com",
+    "phone": "+916742951274",
+    "registration_date": {
+      "$date": "2024-03-03T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "192667"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0106",
+    "first_name": "Priya",
+    "last_name": "Iyer",
+    "email": "priya.iyer106@example.com",
+    "phone": "+919476126166",
+    "registration_date": {
+      "$date": "2024-05-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "149686"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0107",
+    "first_name": "Karan",
+    "last_name": "Verma",
+    "email": "karan.verma107@example.com",
+    "phone": "+917029732067",
+    "registration_date": {
+      "$date": "2024-02-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "590998"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0108",
+    "first_name": "Rohan",
+    "last_name": "Mehta",
+    "email": "rohan.mehta108@example.com",
+    "phone": "+918895835604",
+    "registration_date": {
+      "$date": "2025-02-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "114187"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0109",
+    "first_name": "Rahul",
+    "last_name": "Verma",
+    "email": "rahul.verma109@example.com",
+    "phone": "+919421542509",
+    "registration_date": {
+      "$date": "2024-04-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "512022"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0110",
+    "first_name": "Anaya",
+    "last_name": "Kumar",
+    "email": "anaya.kumar110@example.com",
+    "phone": "+918619957461",
+    "registration_date": {
+      "$date": "2024-03-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "561377"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0111",
+    "first_name": "Neha",
+    "last_name": "Patel",
+    "email": "neha.patel111@example.com",
+    "phone": "+919498813312",
+    "registration_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "202103"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0112",
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "email": "priya.singh112@example.com",
+    "phone": "+916891840491",
+    "registration_date": {
+      "$date": "2024-09-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "650305"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0113",
+    "first_name": "Saanvi",
+    "last_name": "Iyer",
+    "email": "saanvi.iyer113@example.com",
+    "phone": "+918794190715",
+    "registration_date": {
+      "$date": "2024-09-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "734502"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0114",
+    "first_name": "Neha",
+    "last_name": "Kumar",
+    "email": "neha.kumar114@example.com",
+    "phone": "+918232578209",
+    "registration_date": {
+      "$date": "2024-08-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "687301"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0115",
+    "first_name": "Aditya",
+    "last_name": "Patel",
+    "email": "aditya.patel115@example.com",
+    "phone": "+918071493616",
+    "registration_date": {
+      "$date": "2024-12-26T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "332503"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0116",
+    "first_name": "Rahul",
+    "last_name": "Verma",
+    "email": "rahul.verma116@example.com",
+    "phone": "+917891000511",
+    "registration_date": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "302903"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0117",
+    "first_name": "Rahul",
+    "last_name": "Reddy",
+    "email": "rahul.reddy117@example.com",
+    "phone": "+916073837361",
+    "registration_date": {
+      "$date": "2025-01-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "327358"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0118",
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "email": "rohan.sharma118@example.com",
+    "phone": "+916921912028",
+    "registration_date": {
+      "$date": "2025-06-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "243076"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0119",
+    "first_name": "Vivaan",
+    "last_name": "Das",
+    "email": "vivaan.das119@example.com",
+    "phone": "+919410893570",
+    "registration_date": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "572075"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0120",
+    "first_name": "Diya",
+    "last_name": "Malhotra",
+    "email": "diya.malhotra120@example.com",
+    "phone": "+917483950267",
+    "registration_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "241985"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0121",
+    "first_name": "Karan",
+    "last_name": "Sharma",
+    "email": "karan.sharma121@example.com",
+    "phone": "+918851462966",
+    "registration_date": {
+      "$date": "2024-11-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "398587"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0122",
+    "first_name": "Neha",
+    "last_name": "Malhotra",
+    "email": "neha.malhotra122@example.com",
+    "phone": "+917383233140",
+    "registration_date": {
+      "$date": "2024-02-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "426784"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0123",
+    "first_name": "Karan",
+    "last_name": "Jain",
+    "email": "karan.jain123@example.com",
+    "phone": "+917438668106",
+    "registration_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "701612"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0124",
+    "first_name": "Dev",
+    "last_name": "Kumar",
+    "email": "dev.kumar124@example.com",
+    "phone": "+919244387039",
+    "registration_date": {
+      "$date": "2024-03-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "344028"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0125",
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "email": "arjun.singh125@example.com",
+    "phone": "+918441457021",
+    "registration_date": {
+      "$date": "2024-10-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "725210"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0126",
+    "first_name": "Anaya",
+    "last_name": "Patel",
+    "email": "anaya.patel126@example.com",
+    "phone": "+919849455473",
+    "registration_date": {
+      "$date": "2024-12-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "509890"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0127",
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan.gupta127@example.com",
+    "phone": "+916557660603",
+    "registration_date": {
+      "$date": "2024-03-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "754233"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0128",
+    "first_name": "Karan",
+    "last_name": "Kumar",
+    "email": "karan.kumar128@example.com",
+    "phone": "+917741758989",
+    "registration_date": {
+      "$date": "2024-08-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "437878"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0129",
+    "first_name": "Myra",
+    "last_name": "Malhotra",
+    "email": "myra.malhotra129@example.com",
+    "phone": "+917003008608",
+    "registration_date": {
+      "$date": "2025-11-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "137952"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0130",
+    "first_name": "Arjun",
+    "last_name": "Kumar",
+    "email": "arjun.kumar130@example.com",
+    "phone": "+918689631107",
+    "registration_date": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "616285"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0131",
+    "first_name": "Rohan",
+    "last_name": "Das",
+    "email": "rohan.das131@example.com",
+    "phone": "+918919972647",
+    "registration_date": {
+      "$date": "2024-05-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "148689"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0132",
+    "first_name": "Saanvi",
+    "last_name": "Jain",
+    "email": "saanvi.jain132@example.com",
+    "phone": "+916818151481",
+    "registration_date": {
+      "$date": "2024-10-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "172807"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0133",
+    "first_name": "Karan",
+    "last_name": "Patel",
+    "email": "karan.patel133@example.com",
+    "phone": "+918542528072",
+    "registration_date": {
+      "$date": "2024-08-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "243433"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0134",
+    "first_name": "Anaya",
+    "last_name": "Mehta",
+    "email": "anaya.mehta134@example.com",
+    "phone": "+918461563727",
+    "registration_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "326991"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0135",
+    "first_name": "Saanvi",
+    "last_name": "Patel",
+    "email": "saanvi.patel135@example.com",
+    "phone": "+916025483334",
+    "registration_date": {
+      "$date": "2025-04-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "263490"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0136",
+    "first_name": "Simran",
+    "last_name": "Das",
+    "email": "simran.das136@example.com",
+    "phone": "+919282725106",
+    "registration_date": {
+      "$date": "2025-03-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "656547"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0137",
+    "first_name": "Myra",
+    "last_name": "Reddy",
+    "email": "myra.reddy137@example.com",
+    "phone": "+919774988440",
+    "registration_date": {
+      "$date": "2024-05-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "355620"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0138",
+    "first_name": "Rohan",
+    "last_name": "Singh",
+    "email": "rohan.singh138@example.com",
+    "phone": "+918556183815",
+    "registration_date": {
+      "$date": "2024-01-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "462264"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0139",
+    "first_name": "Vivaan",
+    "last_name": "Kumar",
+    "email": "vivaan.kumar139@example.com",
+    "phone": "+919858031603",
+    "registration_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "684834"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0140",
+    "first_name": "Rahul",
+    "last_name": "Patel",
+    "email": "rahul.patel140@example.com",
+    "phone": "+918659815334",
+    "registration_date": {
+      "$date": "2024-09-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "678078"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0141",
+    "first_name": "Anaya",
+    "last_name": "Jain",
+    "email": "anaya.jain141@example.com",
+    "phone": "+919205165923",
+    "registration_date": {
+      "$date": "2024-01-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "562645"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0142",
+    "first_name": "Dev",
+    "last_name": "Sharma",
+    "email": "dev.sharma142@example.com",
+    "phone": "+917246772891",
+    "registration_date": {
+      "$date": "2024-02-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "527924"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0143",
+    "first_name": "Karan",
+    "last_name": "Iyer",
+    "email": "karan.iyer143@example.com",
+    "phone": "+919232414210",
+    "registration_date": {
+      "$date": "2025-03-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "325546"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0144",
+    "first_name": "Simran",
+    "last_name": "Gupta",
+    "email": "simran.gupta144@example.com",
+    "phone": "+917264371456",
+    "registration_date": {
+      "$date": "2024-05-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "498303"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0145",
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "email": "priya.sharma145@example.com",
+    "phone": "+919443733030",
+    "registration_date": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "115560"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0146",
+    "first_name": "Anaya",
+    "last_name": "Das",
+    "email": "anaya.das146@example.com",
+    "phone": "+918736520993",
+    "registration_date": {
+      "$date": "2025-01-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "374582"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0147",
+    "first_name": "Dev",
+    "last_name": "Sharma",
+    "email": "dev.sharma147@example.com",
+    "phone": "+917784804857",
+    "registration_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "781402"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0148",
+    "first_name": "Karan",
+    "last_name": "Mehta",
+    "email": "karan.mehta148@example.com",
+    "phone": "+916338662000",
+    "registration_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "627584"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0149",
+    "first_name": "Dev",
+    "last_name": "Patel",
+    "email": "dev.patel149@example.com",
+    "phone": "+917805064717",
+    "registration_date": {
+      "$date": "2025-07-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "352880"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0150",
+    "first_name": "Rohan",
+    "last_name": "Mehta",
+    "email": "rohan.mehta150@example.com",
+    "phone": "+919933302292",
+    "registration_date": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "788904"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0151",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta151@example.com",
+    "phone": "+919958170545",
+    "registration_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "212743"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0152",
+    "first_name": "Neha",
+    "last_name": "Verma",
+    "email": "neha.verma152@example.com",
+    "phone": "+916807143086",
+    "registration_date": {
+      "$date": "2024-04-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "535018"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0153",
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "email": "arjun.gupta153@example.com",
+    "phone": "+917995481006",
+    "registration_date": {
+      "$date": "2025-05-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "521501"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0154",
+    "first_name": "Myra",
+    "last_name": "Verma",
+    "email": "myra.verma154@example.com",
+    "phone": "+919700806517",
+    "registration_date": {
+      "$date": "2024-10-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "591923"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0155",
+    "first_name": "Simran",
+    "last_name": "Sharma",
+    "email": "simran.sharma155@example.com",
+    "phone": "+916897924264",
+    "registration_date": {
+      "$date": "2024-05-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "211368"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0156",
+    "first_name": "Karan",
+    "last_name": "Mehta",
+    "email": "karan.mehta156@example.com",
+    "phone": "+918066799444",
+    "registration_date": {
+      "$date": "2025-10-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "639418"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0157",
+    "first_name": "Karan",
+    "last_name": "Mehta",
+    "email": "karan.mehta157@example.com",
+    "phone": "+917085155144",
+    "registration_date": {
+      "$date": "2024-12-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "255580"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0158",
+    "first_name": "Saanvi",
+    "last_name": "Singh",
+    "email": "saanvi.singh158@example.com",
+    "phone": "+916029680854",
+    "registration_date": {
+      "$date": "2024-08-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "525200"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0159",
+    "first_name": "Diya",
+    "last_name": "Iyer",
+    "email": "diya.iyer159@example.com",
+    "phone": "+918582639154",
+    "registration_date": {
+      "$date": "2024-05-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "123745"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0160",
+    "first_name": "Aditya",
+    "last_name": "Reddy",
+    "email": "aditya.reddy160@example.com",
+    "phone": "+919505182871",
+    "registration_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "156608"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0161",
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "email": "priya.gupta161@example.com",
+    "phone": "+916060939974",
+    "registration_date": {
+      "$date": "2024-06-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "307968"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0162",
+    "first_name": "Anaya",
+    "last_name": "Verma",
+    "email": "anaya.verma162@example.com",
+    "phone": "+917028239526",
+    "registration_date": {
+      "$date": "2024-04-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "644303"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0163",
+    "first_name": "Dev",
+    "last_name": "Iyer",
+    "email": "dev.iyer163@example.com",
+    "phone": "+918770262198",
+    "registration_date": {
+      "$date": "2025-07-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "615702"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0164",
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "email": "rohan.patel164@example.com",
+    "phone": "+918479112735",
+    "registration_date": {
+      "$date": "2024-07-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "539573"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0165",
+    "first_name": "Rahul",
+    "last_name": "Singh",
+    "email": "rahul.singh165@example.com",
+    "phone": "+916013449721",
+    "registration_date": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "153889"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0166",
+    "first_name": "Rahul",
+    "last_name": "Verma",
+    "email": "rahul.verma166@example.com",
+    "phone": "+919508491430",
+    "registration_date": {
+      "$date": "2025-09-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "387241"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0167",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra167@example.com",
+    "phone": "+918376371752",
+    "registration_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "329542"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0168",
+    "first_name": "Rahul",
+    "last_name": "Iyer",
+    "email": "rahul.iyer168@example.com",
+    "phone": "+916356887120",
+    "registration_date": {
+      "$date": "2024-03-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "259510"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0169",
+    "first_name": "Karan",
+    "last_name": "Gupta",
+    "email": "karan.gupta169@example.com",
+    "phone": "+916486533388",
+    "registration_date": {
+      "$date": "2025-09-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "607692"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0170",
+    "first_name": "Diya",
+    "last_name": "Kumar",
+    "email": "diya.kumar170@example.com",
+    "phone": "+917055962308",
+    "registration_date": {
+      "$date": "2025-03-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "596328"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0171",
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "email": "priya.singh171@example.com",
+    "phone": "+919335606388",
+    "registration_date": {
+      "$date": "2025-07-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "662100"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0172",
+    "first_name": "Aisha",
+    "last_name": "Reddy",
+    "email": "aisha.reddy172@example.com",
+    "phone": "+916963258325",
+    "registration_date": {
+      "$date": "2024-08-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "518122"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0173",
+    "first_name": "Anaya",
+    "last_name": "Sharma",
+    "email": "anaya.sharma173@example.com",
+    "phone": "+918862531344",
+    "registration_date": {
+      "$date": "2024-05-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "585517"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0174",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma174@example.com",
+    "phone": "+919210495072",
+    "registration_date": {
+      "$date": "2025-06-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "313052"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0175",
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan.gupta175@example.com",
+    "phone": "+919164541115",
+    "registration_date": {
+      "$date": "2024-06-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "457670"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0176",
+    "first_name": "Neha",
+    "last_name": "Das",
+    "email": "neha.das176@example.com",
+    "phone": "+917403950507",
+    "registration_date": {
+      "$date": "2024-01-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "464794"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0177",
+    "first_name": "Dev",
+    "last_name": "Malhotra",
+    "email": "dev.malhotra177@example.com",
+    "phone": "+918610509395",
+    "registration_date": {
+      "$date": "2024-08-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "528522"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0178",
+    "first_name": "Arjun",
+    "last_name": "Reddy",
+    "email": "arjun.reddy178@example.com",
+    "phone": "+919299478720",
+    "registration_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "745577"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0179",
+    "first_name": "Simran",
+    "last_name": "Das",
+    "email": "simran.das179@example.com",
+    "phone": "+918575928084",
+    "registration_date": {
+      "$date": "2024-01-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "616841"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0180",
+    "first_name": "Aisha",
+    "last_name": "Gupta",
+    "email": "aisha.gupta180@example.com",
+    "phone": "+917709126650",
+    "registration_date": {
+      "$date": "2024-06-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "554648"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0181",
+    "first_name": "Simran",
+    "last_name": "Das",
+    "email": "simran.das181@example.com",
+    "phone": "+917915829630",
+    "registration_date": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "372504"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0182",
+    "first_name": "Aisha",
+    "last_name": "Gupta",
+    "email": "aisha.gupta182@example.com",
+    "phone": "+918252382786",
+    "registration_date": {
+      "$date": "2025-03-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "392782"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0183",
+    "first_name": "Dev",
+    "last_name": "Sharma",
+    "email": "dev.sharma183@example.com",
+    "phone": "+919239376253",
+    "registration_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "738407"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0184",
+    "first_name": "Myra",
+    "last_name": "Malhotra",
+    "email": "myra.malhotra184@example.com",
+    "phone": "+918354028863",
+    "registration_date": {
+      "$date": "2024-06-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "676776"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0185",
+    "first_name": "Simran",
+    "last_name": "Reddy",
+    "email": "simran.reddy185@example.com",
+    "phone": "+916259401489",
+    "registration_date": {
+      "$date": "2024-07-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "724134"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0186",
+    "first_name": "Aarav",
+    "last_name": "Patel",
+    "email": "aarav.patel186@example.com",
+    "phone": "+917243828559",
+    "registration_date": {
+      "$date": "2024-07-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "672945"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0187",
+    "first_name": "Neha",
+    "last_name": "Kumar",
+    "email": "neha.kumar187@example.com",
+    "phone": "+916740194828",
+    "registration_date": {
+      "$date": "2025-10-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "269576"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0188",
+    "first_name": "Priya",
+    "last_name": "Kumar",
+    "email": "priya.kumar188@example.com",
+    "phone": "+916214062803",
+    "registration_date": {
+      "$date": "2024-12-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "548717"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0189",
+    "first_name": "Myra",
+    "last_name": "Singh",
+    "email": "myra.singh189@example.com",
+    "phone": "+919821792781",
+    "registration_date": {
+      "$date": "2025-01-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "465886"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0190",
+    "first_name": "Saanvi",
+    "last_name": "Verma",
+    "email": "saanvi.verma190@example.com",
+    "phone": "+918005497270",
+    "registration_date": {
+      "$date": "2025-01-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "700569"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0191",
+    "first_name": "Rohan",
+    "last_name": "Malhotra",
+    "email": "rohan.malhotra191@example.com",
+    "phone": "+919848145147",
+    "registration_date": {
+      "$date": "2024-11-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "181376"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0192",
+    "first_name": "Priya",
+    "last_name": "Iyer",
+    "email": "priya.iyer192@example.com",
+    "phone": "+919893773451",
+    "registration_date": {
+      "$date": "2024-09-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "219545"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0193",
+    "first_name": "Aditya",
+    "last_name": "Mehta",
+    "email": "aditya.mehta193@example.com",
+    "phone": "+919487118706",
+    "registration_date": {
+      "$date": "2024-04-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "730582"
+    },
+    "customer_segment": "Premium",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0194",
+    "first_name": "Rahul",
+    "last_name": "Das",
+    "email": "rahul.das194@example.com",
+    "phone": "+919421045533",
+    "registration_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "521616"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0195",
+    "first_name": "Arjun",
+    "last_name": "Verma",
+    "email": "arjun.verma195@example.com",
+    "phone": "+919616105468",
+    "registration_date": {
+      "$date": "2025-02-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "254270"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0196",
+    "first_name": "Rahul",
+    "last_name": "Sharma",
+    "email": "rahul.sharma196@example.com",
+    "phone": "+916489393916",
+    "registration_date": {
+      "$date": "2025-05-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "784684"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0197",
+    "first_name": "Aarav",
+    "last_name": "Sharma",
+    "email": "aarav.sharma197@example.com",
+    "phone": "+919127852035",
+    "registration_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "711776"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0198",
+    "first_name": "Simran",
+    "last_name": "Patel",
+    "email": "simran.patel198@example.com",
+    "phone": "+916767226777",
+    "registration_date": {
+      "$date": "2024-01-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "287357"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0199",
+    "first_name": "Dev",
+    "last_name": "Kumar",
+    "email": "dev.kumar199@example.com",
+    "phone": "+918185957301",
+    "registration_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "761969"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0200",
+    "first_name": "Aditya",
+    "last_name": "Jain",
+    "email": "aditya.jain200@example.com",
+    "phone": "+919342686474",
+    "registration_date": {
+      "$date": "2024-01-26T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "209630"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0201",
+    "first_name": "Simran",
+    "last_name": "Iyer",
+    "email": "simran.iyer201@example.com",
+    "phone": "+916778530512",
+    "registration_date": {
+      "$date": "2025-01-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "526314"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0202",
+    "first_name": "Priya",
+    "last_name": "Das",
+    "email": "priya.das202@example.com",
+    "phone": "+917752955847",
+    "registration_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "485543"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0203",
+    "first_name": "Aisha",
+    "last_name": "Sharma",
+    "email": "aisha.sharma203@example.com",
+    "phone": "+918090131753",
+    "registration_date": {
+      "$date": "2024-08-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "571421"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0204",
+    "first_name": "Simran",
+    "last_name": "Jain",
+    "email": "simran.jain204@example.com",
+    "phone": "+918181232880",
+    "registration_date": {
+      "$date": "2025-01-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "742403"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0205",
+    "first_name": "Rahul",
+    "last_name": "Das",
+    "email": "rahul.das205@example.com",
+    "phone": "+917831352262",
+    "registration_date": {
+      "$date": "2025-08-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "629022"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0206",
+    "first_name": "Aarav",
+    "last_name": "Gupta",
+    "email": "aarav.gupta206@example.com",
+    "phone": "+919314892904",
+    "registration_date": {
+      "$date": "2025-12-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "446147"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0207",
+    "first_name": "Dev",
+    "last_name": "Das",
+    "email": "dev.das207@example.com",
+    "phone": "+918961053314",
+    "registration_date": {
+      "$date": "2025-03-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "321230"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0208",
+    "first_name": "Vivaan",
+    "last_name": "Jain",
+    "email": "vivaan.jain208@example.com",
+    "phone": "+917092169707",
+    "registration_date": {
+      "$date": "2025-12-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "590457"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0209",
+    "first_name": "Karan",
+    "last_name": "Das",
+    "email": "karan.das209@example.com",
+    "phone": "+918283243334",
+    "registration_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "386762"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0210",
+    "first_name": "Myra",
+    "last_name": "Jain",
+    "email": "myra.jain210@example.com",
+    "phone": "+916504574170",
+    "registration_date": {
+      "$date": "2024-07-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "312397"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0211",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra211@example.com",
+    "phone": "+917098351046",
+    "registration_date": {
+      "$date": "2024-11-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "705041"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0212",
+    "first_name": "Simran",
+    "last_name": "Kumar",
+    "email": "simran.kumar212@example.com",
+    "phone": "+919470404568",
+    "registration_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "666856"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0213",
+    "first_name": "Rahul",
+    "last_name": "Singh",
+    "email": "rahul.singh213@example.com",
+    "phone": "+916205040324",
+    "registration_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "517882"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0214",
+    "first_name": "Aisha",
+    "last_name": "Kumar",
+    "email": "aisha.kumar214@example.com",
+    "phone": "+917542638663",
+    "registration_date": {
+      "$date": "2024-10-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "153401"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0215",
+    "first_name": "Neha",
+    "last_name": "Reddy",
+    "email": "neha.reddy215@example.com",
+    "phone": "+919329383681",
+    "registration_date": {
+      "$date": "2025-06-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "496415"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0216",
+    "first_name": "Vivaan",
+    "last_name": "Das",
+    "email": "vivaan.das216@example.com",
+    "phone": "+916759995469",
+    "registration_date": {
+      "$date": "2024-11-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "648314"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0217",
+    "first_name": "Dev",
+    "last_name": "Kumar",
+    "email": "dev.kumar217@example.com",
+    "phone": "+917401790859",
+    "registration_date": {
+      "$date": "2025-04-03T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "574144"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0218",
+    "first_name": "Rohan",
+    "last_name": "Singh",
+    "email": "rohan.singh218@example.com",
+    "phone": "+918396250588",
+    "registration_date": {
+      "$date": "2024-08-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "252335"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0219",
+    "first_name": "Dev",
+    "last_name": "Malhotra",
+    "email": "dev.malhotra219@example.com",
+    "phone": "+916407690690",
+    "registration_date": {
+      "$date": "2024-02-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "568934"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0220",
+    "first_name": "Aarav",
+    "last_name": "Singh",
+    "email": "aarav.singh220@example.com",
+    "phone": "+918462058982",
+    "registration_date": {
+      "$date": "2025-12-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "299676"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0221",
+    "first_name": "Vivaan",
+    "last_name": "Singh",
+    "email": "vivaan.singh221@example.com",
+    "phone": "+917825852390",
+    "registration_date": {
+      "$date": "2025-07-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "463040"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0222",
+    "first_name": "Rahul",
+    "last_name": "Kumar",
+    "email": "rahul.kumar222@example.com",
+    "phone": "+919837878726",
+    "registration_date": {
+      "$date": "2024-02-03T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "460679"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0223",
+    "first_name": "Diya",
+    "last_name": "Iyer",
+    "email": "diya.iyer223@example.com",
+    "phone": "+919562407881",
+    "registration_date": {
+      "$date": "2025-12-25T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "699298"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0224",
+    "first_name": "Neha",
+    "last_name": "Mehta",
+    "email": "neha.mehta224@example.com",
+    "phone": "+917900731518",
+    "registration_date": {
+      "$date": "2024-02-01T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "434734"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0225",
+    "first_name": "Aarav",
+    "last_name": "Das",
+    "email": "aarav.das225@example.com",
+    "phone": "+916119518896",
+    "registration_date": {
+      "$date": "2025-11-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "226051"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0226",
+    "first_name": "Vivaan",
+    "last_name": "Reddy",
+    "email": "vivaan.reddy226@example.com",
+    "phone": "+916214835074",
+    "registration_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "750259"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0227",
+    "first_name": "Rohan",
+    "last_name": "Verma",
+    "email": "rohan.verma227@example.com",
+    "phone": "+916337419581",
+    "registration_date": {
+      "$date": "2024-01-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "447566"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0228",
+    "first_name": "Neha",
+    "last_name": "Kumar",
+    "email": "neha.kumar228@example.com",
+    "phone": "+917724062849",
+    "registration_date": {
+      "$date": "2024-11-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "479371"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0229",
+    "first_name": "Priya",
+    "last_name": "Reddy",
+    "email": "priya.reddy229@example.com",
+    "phone": "+918163375853",
+    "registration_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "670564"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0230",
+    "first_name": "Diya",
+    "last_name": "Iyer",
+    "email": "diya.iyer230@example.com",
+    "phone": "+916962426159",
+    "registration_date": {
+      "$date": "2025-05-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "714914"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0231",
+    "first_name": "Anaya",
+    "last_name": "Sharma",
+    "email": "anaya.sharma231@example.com",
+    "phone": "+916466233969",
+    "registration_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "265225"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0232",
+    "first_name": "Aisha",
+    "last_name": "Mehta",
+    "email": "aisha.mehta232@example.com",
+    "phone": "+918765423422",
+    "registration_date": {
+      "$date": "2024-07-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "556105"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0233",
+    "first_name": "Neha",
+    "last_name": "Kumar",
+    "email": "neha.kumar233@example.com",
+    "phone": "+919830053795",
+    "registration_date": {
+      "$date": "2024-02-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "503176"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0234",
+    "first_name": "Simran",
+    "last_name": "Malhotra",
+    "email": "simran.malhotra234@example.com",
+    "phone": "+917946845878",
+    "registration_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "771267"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0235",
+    "first_name": "Diya",
+    "last_name": "Singh",
+    "email": "diya.singh235@example.com",
+    "phone": "+916860989333",
+    "registration_date": {
+      "$date": "2025-08-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "553424"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0236",
+    "first_name": "Vivaan",
+    "last_name": "Sharma",
+    "email": "vivaan.sharma236@example.com",
+    "phone": "+916655837604",
+    "registration_date": {
+      "$date": "2025-08-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "529949"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0237",
+    "first_name": "Karan",
+    "last_name": "Gupta",
+    "email": "karan.gupta237@example.com",
+    "phone": "+916617306221",
+    "registration_date": {
+      "$date": "2025-10-16T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "563818"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0238",
+    "first_name": "Anaya",
+    "last_name": "Sharma",
+    "email": "anaya.sharma238@example.com",
+    "phone": "+918353080566",
+    "registration_date": {
+      "$date": "2025-12-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "111009"
+    },
+    "customer_segment": "Premium",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0239",
+    "first_name": "Diya",
+    "last_name": "Das",
+    "email": "diya.das239@example.com",
+    "phone": "+918599814099",
+    "registration_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "411620"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0240",
+    "first_name": "Rahul",
+    "last_name": "Malhotra",
+    "email": "rahul.malhotra240@example.com",
+    "phone": "+919612071157",
+    "registration_date": {
+      "$date": "2024-02-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "451462"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0241",
+    "first_name": "Myra",
+    "last_name": "Mehta",
+    "email": "myra.mehta241@example.com",
+    "phone": "+917711283491",
+    "registration_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "375010"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0242",
+    "first_name": "Aisha",
+    "last_name": "Singh",
+    "email": "aisha.singh242@example.com",
+    "phone": "+919195564639",
+    "registration_date": {
+      "$date": "2025-07-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "189498"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0243",
+    "first_name": "Neha",
+    "last_name": "Mehta",
+    "email": "neha.mehta243@example.com",
+    "phone": "+917636433579",
+    "registration_date": {
+      "$date": "2024-10-13T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "589338"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0244",
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "email": "neha.gupta244@example.com",
+    "phone": "+916791883392",
+    "registration_date": {
+      "$date": "2024-08-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "502490"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0245",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma245@example.com",
+    "phone": "+918237583686",
+    "registration_date": {
+      "$date": "2024-11-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "380245"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0246",
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "email": "rohan.patel246@example.com",
+    "phone": "+916742322626",
+    "registration_date": {
+      "$date": "2025-11-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "318737"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0247",
+    "first_name": "Aisha",
+    "last_name": "Das",
+    "email": "aisha.das247@example.com",
+    "phone": "+919814938700",
+    "registration_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "783478"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0248",
+    "first_name": "Saanvi",
+    "last_name": "Reddy",
+    "email": "saanvi.reddy248@example.com",
+    "phone": "+917515913689",
+    "registration_date": {
+      "$date": "2024-01-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "242634"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0249",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma249@example.com",
+    "phone": "+917234198973",
+    "registration_date": {
+      "$date": "2024-08-05T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "765098"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0250",
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "email": "neha.gupta250@example.com",
+    "phone": "+916445702182",
+    "registration_date": {
+      "$date": "2024-05-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "329435"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0251",
+    "first_name": "Aisha",
+    "last_name": "Sharma",
+    "email": "aisha.sharma251@example.com",
+    "phone": "+918613195030",
+    "registration_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "747712"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0252",
+    "first_name": "Saanvi",
+    "last_name": "Verma",
+    "email": "saanvi.verma252@example.com",
+    "phone": "+918078104477",
+    "registration_date": {
+      "$date": "2024-07-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "393093"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0253",
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "email": "arjun.gupta253@example.com",
+    "phone": "+918079815479",
+    "registration_date": {
+      "$date": "2025-04-19T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "799377"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0254",
+    "first_name": "Karan",
+    "last_name": "Verma",
+    "email": "karan.verma254@example.com",
+    "phone": "+917357460202",
+    "registration_date": {
+      "$date": "2024-10-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "194495"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0255",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta255@example.com",
+    "phone": "+918356693212",
+    "registration_date": {
+      "$date": "2024-05-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "768438"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0256",
+    "first_name": "Dev",
+    "last_name": "Malhotra",
+    "email": "dev.malhotra256@example.com",
+    "phone": "+918517820479",
+    "registration_date": {
+      "$date": "2024-12-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "253758"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0257",
+    "first_name": "Simran",
+    "last_name": "Mehta",
+    "email": "simran.mehta257@example.com",
+    "phone": "+918681314471",
+    "registration_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "620618"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0258",
+    "first_name": "Karan",
+    "last_name": "Reddy",
+    "email": "karan.reddy258@example.com",
+    "phone": "+916924982407",
+    "registration_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "271111"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0259",
+    "first_name": "Arjun",
+    "last_name": "Malhotra",
+    "email": "arjun.malhotra259@example.com",
+    "phone": "+917518593212",
+    "registration_date": {
+      "$date": "2024-08-22T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "789653"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0260",
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "email": "neha.singh260@example.com",
+    "phone": "+917057456983",
+    "registration_date": {
+      "$date": "2025-09-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "362230"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0261",
+    "first_name": "Myra",
+    "last_name": "Mehta",
+    "email": "myra.mehta261@example.com",
+    "phone": "+917678678190",
+    "registration_date": {
+      "$date": "2024-11-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "743812"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0262",
+    "first_name": "Rohan",
+    "last_name": "Singh",
+    "email": "rohan.singh262@example.com",
+    "phone": "+916091403365",
+    "registration_date": {
+      "$date": "2025-02-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "142253"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0263",
+    "first_name": "Neha",
+    "last_name": "Das",
+    "email": "neha.das263@example.com",
+    "phone": "+916339360830",
+    "registration_date": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "314453"
+    },
+    "customer_segment": "New",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0264",
+    "first_name": "Diya",
+    "last_name": "Malhotra",
+    "email": "diya.malhotra264@example.com",
+    "phone": "+916338350697",
+    "registration_date": {
+      "$date": "2025-06-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "728448"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0265",
+    "first_name": "Simran",
+    "last_name": "Sharma",
+    "email": "simran.sharma265@example.com",
+    "phone": "+916347737562",
+    "registration_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "512906"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0266",
+    "first_name": "Aarav",
+    "last_name": "Reddy",
+    "email": "aarav.reddy266@example.com",
+    "phone": "+919901568929",
+    "registration_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "375160"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0267",
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "email": "priya.gupta267@example.com",
+    "phone": "+918519948237",
+    "registration_date": {
+      "$date": "2025-01-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "796445"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0268",
+    "first_name": "Saanvi",
+    "last_name": "Singh",
+    "email": "saanvi.singh268@example.com",
+    "phone": "+917861946898",
+    "registration_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "784192"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0269",
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "email": "neha.singh269@example.com",
+    "phone": "+918196608062",
+    "registration_date": {
+      "$date": "2024-02-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "780849"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0270",
+    "first_name": "Dev",
+    "last_name": "Das",
+    "email": "dev.das270@example.com",
+    "phone": "+916748253303",
+    "registration_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "352357"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0271",
+    "first_name": "Anaya",
+    "last_name": "Jain",
+    "email": "anaya.jain271@example.com",
+    "phone": "+918488651261",
+    "registration_date": {
+      "$date": "2024-10-31T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "679011"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0272",
+    "first_name": "Myra",
+    "last_name": "Das",
+    "email": "myra.das272@example.com",
+    "phone": "+917351147217",
+    "registration_date": {
+      "$date": "2024-11-20T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "545214"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0273",
+    "first_name": "Vivaan",
+    "last_name": "Verma",
+    "email": "vivaan.verma273@example.com",
+    "phone": "+916004057714",
+    "registration_date": {
+      "$date": "2025-11-18T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "274738"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0274",
+    "first_name": "Priya",
+    "last_name": "Mehta",
+    "email": "priya.mehta274@example.com",
+    "phone": "+917602196520",
+    "registration_date": {
+      "$date": "2024-08-24T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "229277"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0275",
+    "first_name": "Myra",
+    "last_name": "Singh",
+    "email": "myra.singh275@example.com",
+    "phone": "+919796605560",
+    "registration_date": {
+      "$date": "2025-05-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "567657"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0276",
+    "first_name": "Vivaan",
+    "last_name": "Patel",
+    "email": "vivaan.patel276@example.com",
+    "phone": "+916693444391",
+    "registration_date": {
+      "$date": "2025-01-14T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "608974"
+    },
+    "customer_segment": "Premium",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0277",
+    "first_name": "Diya",
+    "last_name": "Patel",
+    "email": "diya.patel277@example.com",
+    "phone": "+919344031512",
+    "registration_date": {
+      "$date": "2024-11-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "385788"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0278",
+    "first_name": "Simran",
+    "last_name": "Kumar",
+    "email": "simran.kumar278@example.com",
+    "phone": "+917803301355",
+    "registration_date": {
+      "$date": "2024-10-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "188595"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0279",
+    "first_name": "Anaya",
+    "last_name": "Malhotra",
+    "email": "anaya.malhotra279@example.com",
+    "phone": "+917449382279",
+    "registration_date": {
+      "$date": "2024-07-04T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "223158"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0280",
+    "first_name": "Saanvi",
+    "last_name": "Singh",
+    "email": "saanvi.singh280@example.com",
+    "phone": "+919717721612",
+    "registration_date": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "639476"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0281",
+    "first_name": "Diya",
+    "last_name": "Kumar",
+    "email": "diya.kumar281@example.com",
+    "phone": "+917171530255",
+    "registration_date": {
+      "$date": "2024-02-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "635203"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0282",
+    "first_name": "Rohan",
+    "last_name": "Singh",
+    "email": "rohan.singh282@example.com",
+    "phone": "+918384902324",
+    "registration_date": {
+      "$date": "2024-06-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "692234"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0283",
+    "first_name": "Saanvi",
+    "last_name": "Mehta",
+    "email": "saanvi.mehta283@example.com",
+    "phone": "+919625412910",
+    "registration_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "postal_code": "415930"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0284",
+    "first_name": "Aisha",
+    "last_name": "Das",
+    "email": "aisha.das284@example.com",
+    "phone": "+918456456653",
+    "registration_date": {
+      "$date": "2024-04-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "155250"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0285",
+    "first_name": "Simran",
+    "last_name": "Gupta",
+    "email": "simran.gupta285@example.com",
+    "phone": "+918749457702",
+    "registration_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "527809"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0286",
+    "first_name": "Dev",
+    "last_name": "Patel",
+    "email": "dev.patel286@example.com",
+    "phone": "+916995270794",
+    "registration_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "642981"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0287",
+    "first_name": "Neha",
+    "last_name": "Reddy",
+    "email": "neha.reddy287@example.com",
+    "phone": "+916181083379",
+    "registration_date": {
+      "$date": "2025-11-27T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "240563"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0288",
+    "first_name": "Aarav",
+    "last_name": "Sharma",
+    "email": "aarav.sharma288@example.com",
+    "phone": "+918556569461",
+    "registration_date": {
+      "$date": "2025-03-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "522547"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0289",
+    "first_name": "Priya",
+    "last_name": "Kumar",
+    "email": "priya.kumar289@example.com",
+    "phone": "+918902407233",
+    "registration_date": {
+      "$date": "2025-01-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "796877"
+    },
+    "customer_segment": "Regular",
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST0290",
+    "first_name": "Neha",
+    "last_name": "Malhotra",
+    "email": "neha.malhotra290@example.com",
+    "phone": "+917088704361",
+    "registration_date": {
+      "$date": "2024-12-10T00:00:00Z"
+    },
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "postal_code": "256330"
+    },
+    "customer_segment": "Premium",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0291",
+    "first_name": "Aditya",
+    "last_name": "Singh",
+    "email": "aditya.singh291@example.com",
+    "phone": "+916388061750",
+    "registration_date": {
+      "$date": "2024-09-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "167494"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0292",
+    "first_name": "Myra",
+    "last_name": "Malhotra",
+    "email": "myra.malhotra292@example.com",
+    "phone": "+918126535985",
+    "registration_date": {
+      "$date": "2025-12-12T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "381473"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0293",
+    "first_name": "Vivaan",
+    "last_name": "Reddy",
+    "email": "vivaan.reddy293@example.com",
+    "phone": "+918350992278",
+    "registration_date": {
+      "$date": "2024-07-21T00:00:00Z"
+    },
+    "address": {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "country": "India",
+      "postal_code": "168073"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0294",
+    "first_name": "Rahul",
+    "last_name": "Malhotra",
+    "email": "rahul.malhotra294@example.com",
+    "phone": "+917135873471",
+    "registration_date": {
+      "$date": "2025-10-06T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "734450"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0295",
+    "first_name": "Diya",
+    "last_name": "Das",
+    "email": "diya.das295@example.com",
+    "phone": "+916040663922",
+    "registration_date": {
+      "$date": "2024-10-17T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "301850"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0296",
+    "first_name": "Rahul",
+    "last_name": "Iyer",
+    "email": "rahul.iyer296@example.com",
+    "phone": "+919658043971",
+    "registration_date": {
+      "$date": "2024-09-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "175830"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0297",
+    "first_name": "Diya",
+    "last_name": "Singh",
+    "email": "diya.singh297@example.com",
+    "phone": "+917175730465",
+    "registration_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "251924"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0298",
+    "first_name": "Myra",
+    "last_name": "Iyer",
+    "email": "myra.iyer298@example.com",
+    "phone": "+918891598875",
+    "registration_date": {
+      "$date": "2025-09-02T00:00:00Z"
+    },
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "postal_code": "459283"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0299",
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "email": "priya.gupta299@example.com",
+    "phone": "+916383347414",
+    "registration_date": {
+      "$date": "2024-11-28T00:00:00Z"
+    },
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "292642"
+    },
+    "customer_segment": "Regular",
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST0300",
+    "first_name": "Saanvi",
+    "last_name": "Das",
+    "email": "saanvi.das300@example.com",
+    "phone": "+918217799623",
+    "registration_date": {
+      "$date": "2024-04-29T00:00:00Z"
+    },
+    "address": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "postal_code": "566569"
+    },
+    "customer_segment": "New",
+    "is_active": true
+  }
+]

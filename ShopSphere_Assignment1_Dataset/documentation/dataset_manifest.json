@@ -1,0 +1,42 @@
+{
+  "project": "ShopSphere - E-Commerce Order Fulfilment & Customer Experience Management",
+  "database": "shopsphere_db",
+  "synthetic": true,
+  "random_seed": 20251217,
+  "order_period": "2025-01-01 to 2025-12-31",
+  "currency": "INR",
+  "date_encoding": "MongoDB Extended JSON ($date)",
+  "raw_record_counts": {
+    "customers": 301,
+    "products": 80,
+    "orders": 500,
+    "payments": 500,
+    "deliveries": 387,
+    "returns": 58
+  },
+  "cleaned_record_counts": {
+    "customers": 300,
+    "products": 80,
+    "orders": 500,
+    "payments": 500,
+    "deliveries": 387,
+    "returns": 58
+  },
+  "notes": [
+    "All records are fictional.",
+    "Raw files contain four explicitly documented QA test anomalies.",
+    "Cleaned files are intended for import.",
+    "Orders embed order_items with product_id references and purchase-time product snapshots.",
+    "Payments, deliveries and returns reference orders using order_id."
+  ],
+  "product_catalogue_note": "80 products: 4 categories \u00d7 10 base product types \u00d7 2 variants.",
+  "generation_rules": [
+    "Customer IDs, product IDs, order IDs, payment IDs, delivery IDs and return IDs are generated as unique sequential identifiers.",
+    "Customer names, cities, states, segments and active flags are sampled from documented fictional value lists using a fixed random seed.",
+    "Products cover Electronics, Fashion, Home & Kitchen and Personal Care, with 20 products per category.",
+    "Orders are dated within calendar year 2025; each order contains 1\u20134 distinct products and quantities from 1 to 3.",
+    "Line totals equal quantity multiplied by the purchase-time unit price; order total equals subtotal plus shipping fee minus discount.",
+    "Every payment references one order; delivery documents are generated for shipped or delivered orders; returns are generated only for delivered orders.",
+    "Four QA anomalies are deliberately injected into raw files and explicitly documented; cleaned files remediate them."
+  ]
+}
